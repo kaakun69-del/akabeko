@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "赤、ベコ｜４コマ漫画",
+  "short_name": "赤、ベコ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f1e7",
+  "theme_color": "#b52f27",
+  "icons": [
+    {
+      "src": "./mascot.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
