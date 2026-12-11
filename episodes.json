@@ -28,7 +28,8 @@
         "scene": "motion",
         "pose": -12
       }
-    ]
+    ],
+    "image": "comics/episode-1.png"
   },
   {
     "id": 2,
@@ -59,7 +60,8 @@
         "scene": "kotatsu",
         "pose": -8
       }
-    ]
+    ],
+    "image": "comics/episode-2.png"
   },
   {
     "id": 3,
@@ -90,7 +92,8 @@
         "scene": "snow",
         "pose": -8
       }
-    ]
+    ],
+    "image": "comics/episode-3.png"
   },
   {
     "id": 4,
@@ -121,6 +124,7 @@
         "scene": "plain",
         "pose": -8
       }
-    ]
+    ],
+    "image": "comics/episode-4.png"
   }
 ]
