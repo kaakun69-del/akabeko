@@ -158,5 +158,37 @@
       }
     ],
     "image": "comics/episode-5.png"
+  },
+  {
+    "id": 6,
+    "date": "2026-12-17",
+    "title": "年賀状",
+    "panels": [
+      {
+        "a": "年賀状を作るよ。",
+        "b": "どんな絵にする？",
+        "scene": "plain",
+        "pose": 0
+      },
+      {
+        "a": "足あとをハンコにする！",
+        "b": "それ、いいね。",
+        "scene": "plain",
+        "pose": 0
+      },
+      {
+        "a": "ぺたっ！ できた！",
+        "b": "あっ、まだインクが…",
+        "scene": "motion",
+        "pose": 12
+      },
+      {
+        "a": "これで完成！",
+        "b": "床までお正月だね。",
+        "scene": "plain",
+        "pose": 0
+      }
+    ],
+    "image": "comics/episode-6.png"
   }
 ]
